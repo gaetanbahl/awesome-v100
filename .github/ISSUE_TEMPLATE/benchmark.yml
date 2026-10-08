@@ -1,0 +1,35 @@
+name: Share a benchmark or working recipe
+description: Contribute a reproducible V100 result, including useful negative results.
+title: "[Benchmark] "
+body:
+  - type: markdown
+    attributes:
+      value: Please use the fields in benchmarks/TEMPLATE.md. Working single-card 16 GB configurations are especially welcome.
+  - type: textarea
+    id: result
+    attributes:
+      label: Result and use case
+      description: State what works, partially works, or fails, and when it was tested.
+    validations:
+      required: true
+  - type: textarea
+    id: configuration
+    attributes:
+      label: Hardware, software, model, and launch configuration
+      description: Give exact revisions, quantization, compute/KV dtype, context, batch/concurrency, and GPU placement.
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: Measurements and correctness checks
+      description: Separate prompt/decode/aggregate throughput and include peak memory, measurement method, repeated runs, and output-quality checks.
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Reproduction commands, logs, and limitations
+      description: Link raw evidence and disclose untested paths or project affiliation. Remove private data before submitting.
+    validations:
+      required: true

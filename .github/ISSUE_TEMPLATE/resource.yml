@@ -1,0 +1,42 @@
+name: Suggest a resource
+description: Add a useful V100 project, guide, model recipe, or paper.
+title: "[Resource] "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Canonical resource URL
+      description: Prefer the original author or upstream project.
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: What does it provide, and why is it useful for V100 users?
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Evidence type
+      options:
+        - Official documentation or specifications
+        - Upstream build path
+        - Community implementation or first-hand report
+        - Model card or checkpoint
+        - Historical deployment
+        - Research paper or prototype
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Versions, hardware, and restrictions
+      description: Include source date, GPU count, 16/32 GB, PCIe/SXM, OS, engine, dtype, and limitations where known. Say what has not been tested.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation, if any
+      description: Self-submissions are welcome; please disclose your relationship to the project.

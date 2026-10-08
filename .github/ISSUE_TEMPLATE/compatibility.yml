@@ -1,0 +1,31 @@
+name: Report a compatibility correction
+description: Correct a version claim, broken link, unsupported feature, or observed regression.
+title: "[Compatibility] "
+body:
+  - type: textarea
+    id: affected
+    attributes:
+      label: Which entry or claim needs correction?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Exact hardware and software
+      description: Include GPU count, VRAM, PCIe/SXM, OS, driver, CUDA runtime/compiler, framework, engine commit, model revision, and relevant kernel packages.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Evidence or reproduction
+      description: Link a primary source or provide commands, the complete relevant error, and expected/actual behavior. Remove credentials and private data.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested correction and scope
+      description: Distinguish a particular broken release from a general hardware limitation.
+    validations:
+      required: true
