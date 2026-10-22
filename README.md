@@ -6,7 +6,7 @@
 
 **Contributions are welcome!** Add useful resources, reproducible results, corrections, and working configurations through an issue or pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [benchmark template](benchmarks/TEMPLATE.md).
 
-This is a source-reviewed collection, **not a hardware-tested compatibility certification**. A model card establishes what a model is; it does not establish that its default installation works on a V100. Community performance claims remain attributed to their authors.
+This is primarily a source-reviewed collection, **not a hardware-tested compatibility certification**. Explicitly labeled first-hand benchmark reports cover only their recorded configurations. A model card establishes what a model is; it does not establish that its default installation works on a V100. Community performance claims remain attributed to their authors.
 
 ## Contents
 
@@ -316,6 +316,7 @@ Measure **correctness and performance separately**. Report prompt processing, to
 - **Build — [nvtop](https://github.com/Syllo/nvtop)** — Interactive utilization and process monitoring; useful for detecting CPU fallback, idle peer GPUs, or unexpected VRAM use.
 - **Build — [gpu-burn](https://github.com/wilicc/gpu-burn)** — A deliberate thermal/stability stress tool, not a model benchmark. Use CUDA 12.x and explicitly select `COMPUTE=70`; current defaults should not be assumed to target V100.
 - **Community — [V100 benchmarks 2026](https://github.com/pocketcoder-ch/v100-benchmarks-2026)** — Broad workload coverage and configurations to reproduce; compare only matching model revisions, quantizations, context lengths, and measurement methods.
+- **First-hand test — [2× V100 PCIe 32 GB: Qwen3.8-27B QUASAR NVFP4 with 1Cat-vLLM and DFlash2](benchmarks/2026-10-22-2x-v100-32gb-qwen38-27b-1cat.md)** — October 22, 2026 measurements on 1Cat-vLLM 1.5.1: natural-chat decode estimates of 81–143 tokens/s across three tasks, cold prefill through 32k tokens, CPU prefix-cache reuse, queueing, and six small correctness checks. Includes raw data and reproducible scripts; TP=2, FP16 compute, FP8 KV, PCIe ×16/×8, P2P disabled.
 - **Local — [Benchmark submission template](benchmarks/TEMPLATE.md)** — A structured record of hardware, software, workload, output validity, and measurements so community results remain comparable.
 
 ## Compatibility reports and common traps

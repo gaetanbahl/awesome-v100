@@ -1,0 +1,1308 @@
+{
+  "packages": [
+    [
+      "1cat-vllm",
+      "1.5.1"
+    ],
+    [
+      "Jinja2",
+      "3.1.6"
+    ],
+    [
+      "MarkupSafe",
+      "3.0.4"
+    ],
+    [
+      "PyJWT",
+      "2.15.1"
+    ],
+    [
+      "PyYAML",
+      "6.0.3"
+    ],
+    [
+      "Pygments",
+      "2.21.0"
+    ],
+    [
+      "agent-detector",
+      "2.0.0"
+    ],
+    [
+      "aiofile",
+      "3.12.3"
+    ],
+    [
+      "aiofiles",
+      "25.1.0"
+    ],
+    [
+      "aiohappyeyeballs",
+      "2.7.1"
+    ],
+    [
+      "aiohttp",
+      "3.14.5"
+    ],
+    [
+      "aiosignal",
+      "1.4.0"
+    ],
+    [
+      "annotated-doc",
+      "0.0.5"
+    ],
+    [
+      "annotated-types",
+      "0.8.0"
+    ],
+    [
+      "anthropic",
+      "1.15.0"
+    ],
+    [
+      "anyio",
+      "4.15.1"
+    ],
+    [
+      "apache-tvm-ffi",
+      "0.1.10"
+    ],
+    [
+      "astor",
+      "0.8.1"
+    ],
+    [
+      "attrs",
+      "26.1.0"
+    ],
+    [
+      "awscrt",
+      "0.38.0"
+    ],
+    [
+      "blake3",
+      "1.0.11"
+    ],
+    [
+      "cachetools",
+      "7.2.3"
+    ],
+    [
+      "caio",
+      "0.12.9"
+    ],
+    [
+      "cbor2",
+      "6.1.5"
+    ],
+    [
+      "certifi",
+      "2026.7.22"
+    ],
+    [
+      "cffi",
+      "2.1.1"
+    ],
+    [
+      "charset-normalizer",
+      "3.5.2"
+    ],
+    [
+      "click",
+      "8.5.0"
+    ],
+    [
+      "cloudpickle",
+      "3.1.2"
+    ],
+    [
+      "compressed-tensors",
+      "0.15.0.1"
+    ],
+    [
+      "cryptography",
+      "50.0.2"
+    ],
+    [
+      "cuda-bindings",
+      "12.9.4"
+    ],
+    [
+      "cuda-pathfinder",
+      "1.8.3"
+    ],
+    [
+      "cuda-python",
+      "12.9.4"
+    ],
+    [
+      "cuda-tile",
+      "1.6.0"
+    ],
+    [
+      "cufile-python",
+      "0.2.0"
+    ],
+    [
+      "cupy-cuda12x",
+      "14.2.0"
+    ],
+    [
+      "depyf",
+      "0.20.0"
+    ],
+    [
+      "detect-installer",
+      "0.2.1"
+    ],
+    [
+      "dill",
+      "0.4.1"
+    ],
+    [
+      "diskcache",
+      "5.6.3"
+    ],
+    [
+      "dnspython",
+      "2.9.0"
+    ],
+    [
+      "docstring_parser",
+      "0.18.0"
+    ],
+    [
+      "einops",
+      "0.8.2"
+    ],
+    [
+      "email-validator",
+      "2.3.0"
+    ],
+    [
+      "fastapi",
+      "0.141.1"
+    ],
+    [
+      "fastapi-cli",
+      "0.0.32"
+    ],
+    [
+      "fastapi-cloud-cli",
+      "0.26.0"
+    ],
+    [
+      "fastar",
+      "0.12.0"
+    ],
+    [
+      "fastsafetensors",
+      "0.5.0"
+    ],
+    [
+      "filelock",
+      "4.2.2"
+    ],
+    [
+      "flashinfer-cubin",
+      "0.6.11.post2"
+    ],
+    [
+      "flashinfer-python",
+      "0.6.11.post2"
+    ],
+    [
+      "frozenlist",
+      "1.8.0"
+    ],
+    [
+      "fsspec",
+      "2026.9.0"
+    ],
+    [
+      "gguf",
+      "0.19.0"
+    ],
+    [
+      "google-api-core",
+      "2.34.0"
+    ],
+    [
+      "google-auth",
+      "2.62.0"
+    ],
+    [
+      "google-cloud-bigtable",
+      "2.50.1"
+    ],
+    [
+      "google-cloud-core",
+      "2.8.0"
+    ],
+    [
+      "google-cloud-monitoring",
+      "2.32.0"
+    ],
+    [
+      "google-crc32c",
+      "1.9.0"
+    ],
+    [
+      "googleapis-common-protos",
+      "1.75.5"
+    ],
+    [
+      "grpc-google-iam-v1",
+      "0.14.5"
+    ],
+    [
+      "grpcio",
+      "1.78.0"
+    ],
+    [
+      "grpcio-observability",
+      "1.78.0"
+    ],
+    [
+      "grpcio-status",
+      "1.78.0"
+    ],
+    [
+      "h11",
+      "0.16.0"
+    ],
+    [
+      "hf-xet",
+      "1.7.0"
+    ],
+    [
+      "httpcore",
+      "1.0.9"
+    ],
+    [
+      "httpcore2",
+      "2.13.1"
+    ],
+    [
+      "httptools",
+      "0.9.0"
+    ],
+    [
+      "httpx",
+      "0.28.1"
+    ],
+    [
+      "httpx2",
+      "2.13.1"
+    ],
+    [
+      "huggingface_hub",
+      "2.2.0"
+    ],
+    [
+      "humming-kernels",
+      "0.1.2"
+    ],
+    [
+      "idna",
+      "3.20"
+    ],
+    [
+      "ijson",
+      "3.6.0"
+    ],
+    [
+      "importlib_metadata",
+      "8.7.1"
+    ],
+    [
+      "iniconfig",
+      "2.3.1"
+    ],
+    [
+      "interegular",
+      "0.3.3"
+    ],
+    [
+      "jiter",
+      "0.17.0"
+    ],
+    [
+      "jmespath",
+      "1.1.0"
+    ],
+    [
+      "jsonschema",
+      "4.26.0"
+    ],
+    [
+      "jsonschema-specifications",
+      "2025.9.1"
+    ],
+    [
+      "lark",
+      "1.3.1"
+    ],
+    [
+      "llguidance",
+      "1.7.6"
+    ],
+    [
+      "llvmlite",
+      "0.49.0"
+    ],
+    [
+      "lm-format-enforcer",
+      "0.11.3"
+    ],
+    [
+      "lmcache",
+      "0.5.6"
+    ],
+    [
+      "loguru",
+      "0.7.3"
+    ],
+    [
+      "markdown-it-py",
+      "4.2.0"
+    ],
+    [
+      "mcp",
+      "2.3.0"
+    ],
+    [
+      "mcp-types",
+      "2.3.0"
+    ],
+    [
+      "mdurl",
+      "0.1.2"
+    ],
+    [
+      "mistral_common",
+      "1.12.0"
+    ],
+    [
+      "ml_dtypes",
+      "0.6.0"
+    ],
+    [
+      "model-hosting-container-standards",
+      "0.1.16"
+    ],
+    [
+      "mpmath",
+      "1.3.0"
+    ],
+    [
+      "msgspec",
+      "0.22.0"
+    ],
+    [
+      "multidict",
+      "7.1.0"
+    ],
+    [
+      "networkx",
+      "3.7"
+    ],
+    [
+      "ninja",
+      "1.13.2"
+    ],
+    [
+      "numba",
+      "0.67.0"
+    ],
+    [
+      "numpy",
+      "2.2.6"
+    ],
+    [
+      "nvidia-cublas-cu12",
+      "12.8.4.1"
+    ],
+    [
+      "nvidia-cuda-cccl-cu12",
+      "12.9.27"
+    ],
+    [
+      "nvidia-cuda-cupti-cu12",
+      "12.8.90"
+    ],
+    [
+      "nvidia-cuda-nvcc-cu12",
+      "12.9.86"
+    ],
+    [
+      "nvidia-cuda-nvdisasm",
+      "13.4.92"
+    ],
+    [
+      "nvidia-cuda-nvrtc-cu12",
+      "12.8.93"
+    ],
+    [
+      "nvidia-cuda-runtime-cu12",
+      "12.8.90"
+    ],
+    [
+      "nvidia-cudnn-cu12",
+      "9.10.2.21"
+    ],
+    [
+      "nvidia-cudnn-frontend",
+      "1.18.0"
+    ],
+    [
+      "nvidia-cufft-cu12",
+      "11.3.3.83"
+    ],
+    [
+      "nvidia-cufile-cu12",
+      "1.13.1.3"
+    ],
+    [
+      "nvidia-curand-cu12",
+      "10.3.9.90"
+    ],
+    [
+      "nvidia-cusolver-cu12",
+      "11.7.3.90"
+    ],
+    [
+      "nvidia-cusparse-cu12",
+      "12.5.8.93"
+    ],
+    [
+      "nvidia-cusparselt-cu12",
+      "0.7.1"
+    ],
+    [
+      "nvidia-cutlass-dsl",
+      "4.7.0"
+    ],
+    [
+      "nvidia-cutlass-dsl-libs-base",
+      "4.7.0"
+    ],
+    [
+      "nvidia-cutlass-dsl-libs-core",
+      "4.7.0"
+    ],
+    [
+      "nvidia-cutlass-dsl-libs-cu12",
+      "4.7.0"
+    ],
+    [
+      "nvidia-ml-py",
+      "13.615.71"
+    ],
+    [
+      "nvidia-nccl-cu12",
+      "2.27.5"
+    ],
+    [
+      "nvidia-nvjitlink-cu12",
+      "12.8.93"
+    ],
+    [
+      "nvidia-nvshmem-cu12",
+      "3.4.5"
+    ],
+    [
+      "nvidia-nvtx-cu12",
+      "12.8.90"
+    ],
+    [
+      "nvtx",
+      "0.2.16"
+    ],
+    [
+      "openai",
+      "3.35.1"
+    ],
+    [
+      "openai-harmony",
+      "0.0.8"
+    ],
+    [
+      "opencv-python-headless",
+      "5.0.0.93"
+    ],
+    [
+      "opentelemetry-api",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-exporter-http-transport",
+      "0.66b1"
+    ],
+    [
+      "opentelemetry-exporter-otlp",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-exporter-otlp-common",
+      "0.66b1"
+    ],
+    [
+      "opentelemetry-exporter-otlp-proto-common",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-exporter-otlp-proto-grpc",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-exporter-otlp-proto-http",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-exporter-prometheus",
+      "0.61b0"
+    ],
+    [
+      "opentelemetry-proto",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-sdk",
+      "1.40.0"
+    ],
+    [
+      "opentelemetry-semantic-conventions",
+      "0.61b0"
+    ],
+    [
+      "opentelemetry-semantic-conventions-ai",
+      "0.5.1"
+    ],
+    [
+      "outlines_core",
+      "0.2.14"
+    ],
+    [
+      "packaging",
+      "26.3"
+    ],
+    [
+      "partial-json-parser",
+      "0.2.1.1.post7"
+    ],
+    [
+      "pillow",
+      "13.0.0"
+    ],
+    [
+      "pluggy",
+      "1.7.0"
+    ],
+    [
+      "prometheus-fastapi-instrumentator",
+      "8.1.0"
+    ],
+    [
+      "prometheus_client",
+      "0.24.1"
+    ],
+    [
+      "propcache",
+      "0.5.4"
+    ],
+    [
+      "proto-plus",
+      "1.29.0"
+    ],
+    [
+      "protobuf",
+      "6.33.6"
+    ],
+    [
+      "psutil",
+      "7.2.2"
+    ],
+    [
+      "py-cpuinfo",
+      "9.0.0"
+    ],
+    [
+      "pyasn1",
+      "0.6.4"
+    ],
+    [
+      "pyasn1_modules",
+      "0.4.2"
+    ],
+    [
+      "pybase64",
+      "1.5.1"
+    ],
+    [
+      "pycountry",
+      "26.2.16"
+    ],
+    [
+      "pycparser",
+      "3.11"
+    ],
+    [
+      "pydantic",
+      "2.13.5"
+    ],
+    [
+      "pydantic-extra-types",
+      "2.11.1"
+    ],
+    [
+      "pydantic-settings",
+      "2.16.0"
+    ],
+    [
+      "pydantic_core",
+      "2.46.5"
+    ],
+    [
+      "pyelftools",
+      "0.33"
+    ],
+    [
+      "pytest",
+      "9.1.1"
+    ],
+    [
+      "python-dotenv",
+      "1.2.4"
+    ],
+    [
+      "python-json-logger",
+      "4.2.0"
+    ],
+    [
+      "python-multipart",
+      "0.0.32"
+    ],
+    [
+      "pyzmq",
+      "27.2.0"
+    ],
+    [
+      "quack-kernels",
+      "0.6.5"
+    ],
+    [
+      "redis",
+      "8.1.0"
+    ],
+    [
+      "referencing",
+      "0.37.0"
+    ],
+    [
+      "regex",
+      "2026.9.29"
+    ],
+    [
+      "requests",
+      "2.34.2"
+    ],
+    [
+      "rich",
+      "15.0.0"
+    ],
+    [
+      "rich-toolkit",
+      "0.20.6"
+    ],
+    [
+      "rignore",
+      "0.8.1"
+    ],
+    [
+      "rpds-py",
+      "2026.9.1"
+    ],
+    [
+      "safetensors",
+      "0.8.0"
+    ],
+    [
+      "sentencepiece",
+      "0.2.2"
+    ],
+    [
+      "sentry-sdk",
+      "2.72.0"
+    ],
+    [
+      "setproctitle",
+      "1.3.8"
+    ],
+    [
+      "setuptools",
+      "80.10.2"
+    ],
+    [
+      "setuptools-scm",
+      "10.3.4"
+    ],
+    [
+      "shellingham",
+      "1.5.4"
+    ],
+    [
+      "six",
+      "1.17.0"
+    ],
+    [
+      "sniffio",
+      "1.3.1"
+    ],
+    [
+      "sortedcontainers",
+      "2.4.0"
+    ],
+    [
+      "sse-starlette",
+      "3.5.0"
+    ],
+    [
+      "starlette",
+      "1.8.0"
+    ],
+    [
+      "supervisor",
+      "4.3.0"
+    ],
+    [
+      "sympy",
+      "1.14.0"
+    ],
+    [
+      "tabulate",
+      "0.10.0"
+    ],
+    [
+      "tiktoken",
+      "0.14.0"
+    ],
+    [
+      "tilelang",
+      "0.1.10"
+    ],
+    [
+      "tokenizers",
+      "0.23.3"
+    ],
+    [
+      "torch",
+      "2.10.0+cu128"
+    ],
+    [
+      "torch_c_dlpack_ext",
+      "0.1.5"
+    ],
+    [
+      "torchaudio",
+      "2.10.0+cu128"
+    ],
+    [
+      "torchvision",
+      "0.25.0+cu128"
+    ],
+    [
+      "tqdm",
+      "4.70.1"
+    ],
+    [
+      "transformers",
+      "5.20.1"
+    ],
+    [
+      "triton",
+      "3.6.0"
+    ],
+    [
+      "truststore",
+      "0.10.5"
+    ],
+    [
+      "typer",
+      "0.27.3"
+    ],
+    [
+      "typing-inspection",
+      "0.4.4"
+    ],
+    [
+      "typing_extensions",
+      "4.16.0"
+    ],
+    [
+      "urllib3",
+      "2.8.0"
+    ],
+    [
+      "uvicorn",
+      "0.54.0"
+    ],
+    [
+      "uvloop",
+      "0.23.0"
+    ],
+    [
+      "vcs-versioning",
+      "2.6.0"
+    ],
+    [
+      "watchfiles",
+      "1.3.0"
+    ],
+    [
+      "websockets",
+      "17.2"
+    ],
+    [
+      "xgrammar",
+      "0.2.7"
+    ],
+    [
+      "yarl",
+      "1.25.1"
+    ],
+    [
+      "z3-solver",
+      "4.15.4.0"
+    ],
+    [
+      "zipp",
+      "4.1.1"
+    ]
+  ],
+  "torch": "2.10.0+cu128",
+  "runtime_cuda": "12.8",
+  "cudnn": 91002,
+  "nccl": [
+    2,
+    27,
+    5
+  ],
+  "compiled_arches": [
+    "sm_70",
+    "sm_75",
+    "sm_80",
+    "sm_86",
+    "sm_90",
+    "sm_100",
+    "sm_120"
+  ],
+  "models": {
+    "QUASAR-QAT--Qwen3.8-27B-QUASAR-NVFP4": {
+      "4a22293aa6d1026844bc93a8727f1837e48acd89": {
+        "files": [
+          {
+            "name": "model-00001-of-00005.safetensors",
+            "bytes": 2542796928,
+            "blob_id": "4a8c494ff93bdcba95af387374af1c82bb96538ae699bc428a152ae160e654fc"
+          },
+          {
+            "name": "tokenizer_config.json",
+            "bytes": 17928,
+            "blob_id": "5de744b3fca2129d7186979ae47c06be33903243"
+          },
+          {
+            "name": "model-00002-of-00005.safetensors",
+            "bytes": 4972421472,
+            "blob_id": "0de33e00c7e912918b93850ed1155757c2ddbdb397096700242cd812e4970f36"
+          },
+          {
+            "name": "config.json",
+            "bytes": 5272,
+            "blob_id": "40f15c794a625c3375755693276d787bd74195cb"
+          },
+          {
+            "name": "chat_template.jinja",
+            "bytes": 8952,
+            "blob_id": "c0c686f9c38d70d179fb7b5f5aa7530bc913dda3"
+          },
+          {
+            "name": "model-00005-of-00005.safetensors",
+            "bytes": 3086810776,
+            "blob_id": "3e5a5bc0e334e30b6e4b2e079c8239a078839dd90de35cc947f7b77973490c87"
+          },
+          {
+            "name": "model-00003-of-00005.safetensors",
+            "bytes": 4979962888,
+            "blob_id": "f06d14104fbedbe3f7346364084936d607a9aa2b5cc2d28ba75c208505aed703"
+          },
+          {
+            "name": "model-00004-of-00005.safetensors",
+            "bytes": 4977289272,
+            "blob_id": "b51c85d6106d0b16190cfc105c2ff074d307c7d014384263e21cee64be5804d4"
+          },
+          {
+            "name": "generation_config.json",
+            "bytes": 214,
+            "blob_id": "8b9f95da7b8d22a1ef9de7d28c2dc52eeb04d41e"
+          },
+          {
+            "name": "preprocessor_config.json",
+            "bytes": 390,
+            "blob_id": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+          },
+          {
+            "name": "model.safetensors.index.json",
+            "bytes": 278283,
+            "blob_id": "3a8120604da25d0d09daef8fe3638af93cac679c"
+          },
+          {
+            "name": "tokenizer.json",
+            "bytes": 12809320,
+            "blob_id": "ddca7e708ff0da8902fdcef5209d5eea8bf922715733eb02f93026a37478e426"
+          },
+          {
+            "name": "video_preprocessor_config.json",
+            "bytes": 385,
+            "blob_id": "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+          }
+        ],
+        "config": {
+          "architectures": [
+            "Qwen3_5ForConditionalGeneration"
+          ],
+          "dtype": "bfloat16",
+          "image_token_id": 248056,
+          "language_model_only": false,
+          "model_type": "qwen3_5",
+          "quantization_config": {
+            "config_groups": {
+              "group_0": {
+                "format": "nvfp4-pack-quantized",
+                "input_activations": {
+                  "actorder": null,
+                  "block_structure": null,
+                  "dynamic": "local",
+                  "group_size": 16,
+                  "num_bits": 4,
+                  "observer": "static_minmax",
+                  "observer_kwargs": {},
+                  "scale_dtype": "torch.float8_e4m3fn",
+                  "strategy": "tensor_group",
+                  "symmetric": true,
+                  "type": "float",
+                  "zp_dtype": null
+                },
+                "output_activations": null,
+                "targets": [
+                  "Linear"
+                ],
+                "weights": {
+                  "actorder": null,
+                  "block_structure": null,
+                  "dynamic": false,
+                  "group_size": 16,
+                  "num_bits": 4,
+                  "observer": "memoryless_minmax",
+                  "observer_kwargs": {},
+                  "scale_dtype": "torch.float8_e4m3fn",
+                  "strategy": "tensor_group",
+                  "symmetric": true,
+                  "type": "float",
+                  "zp_dtype": null
+                }
+              }
+            },
+            "format": "nvfp4-pack-quantized",
+            "global_compression_ratio": null,
+            "ignore": [
+              "lm_head",
+              "re:.*visual.*",
+              "re:.*mtp.*",
+              "re:.*embed_vision.*",
+              "re:.*embed_audio.*",
+              "re:.*vision_embedder.*"
+            ],
+            "kv_cache_scheme": null,
+            "producer": {
+              "name": "qatfactory",
+              "version": "0.1.0"
+            },
+            "quant_method": "compressed-tensors",
+            "quantization_status": "compressed",
+            "sparsity_config": {},
+            "transform_config": {}
+          },
+          "text_config": {
+            "attention_bias": false,
+            "attention_dropout": 0.0,
+            "attn_output_gate": true,
+            "bos_token_id": 248044,
+            "dtype": "bfloat16",
+            "eos_token_id": 248044,
+            "full_attention_interval": 4,
+            "head_dim": 256,
+            "hidden_act": "silu",
+            "hidden_size": 5120,
+            "initializer_range": 0.02,
+            "intermediate_size": 17408,
+            "layer_types": [
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention"
+            ],
+            "linear_conv_kernel_dim": 4,
+            "linear_key_head_dim": 128,
+            "linear_num_key_heads": 16,
+            "linear_num_value_heads": 48,
+            "linear_value_head_dim": 128,
+            "mamba_ssm_dtype": "float32",
+            "max_position_embeddings": 262144,
+            "model_type": "qwen3_5_text",
+            "mtp_num_hidden_layers": 1,
+            "mtp_use_dedicated_embeddings": false,
+            "num_attention_heads": 24,
+            "num_hidden_layers": 64,
+            "num_key_value_heads": 4,
+            "output_gate_type": "swish",
+            "pad_token_id": null,
+            "partial_rotary_factor": 0.25,
+            "rms_norm_eps": 1e-06,
+            "rope_parameters": {
+              "mrope_interleaved": true,
+              "mrope_section": [
+                11,
+                11,
+                10
+              ],
+              "partial_rotary_factor": 0.25,
+              "rope_theta": 10000000,
+              "rope_type": "default"
+            },
+            "tie_word_embeddings": false,
+            "use_cache": true,
+            "vocab_size": 248320
+          },
+          "tie_word_embeddings": false,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "5.8.0.dev0",
+          "video_token_id": 248057,
+          "vision_config": {
+            "deepstack_visual_indexes": [],
+            "depth": 27,
+            "dtype": "bfloat16",
+            "hidden_act": "gelu_pytorch_tanh",
+            "hidden_size": 1152,
+            "in_channels": 3,
+            "initializer_range": 0.02,
+            "intermediate_size": 4304,
+            "model_type": "qwen3_5",
+            "num_heads": 16,
+            "num_position_embeddings": 2304,
+            "out_hidden_size": 5120,
+            "patch_size": 16,
+            "spatial_merge_size": 2,
+            "temporal_patch_size": 2
+          },
+          "vision_end_token_id": 248054,
+          "vision_start_token_id": 248053
+        }
+      }
+    },
+    "incoai--Qwen3.8-27B-DFlash2": {
+      "015e795645c74b1a0eeef3b570031fb62e769bc5": {
+        "files": [
+          {
+            "name": "model.safetensors",
+            "bytes": 3848817896,
+            "blob_id": "b5870b9c57bd675d8eedb478ac8964cde20ae79b60de6f223b8a5a6bfb4ced2b"
+          },
+          {
+            "name": "config.json",
+            "bytes": 1239,
+            "blob_id": "79279cc5665bced6f3cdaa2095a2ffe819497b2e"
+          }
+        ],
+        "config": {
+          "architectures": [
+            "DFlash2DraftModel"
+          ],
+          "attention_bias": false,
+          "attention_dropout": 0.0,
+          "bos_token_id": null,
+          "is_causal": false,
+          "dflash_config": {
+            "block_size": 8,
+            "conv_group_size": 16,
+            "conv_kernel_size": 2,
+            "mask_token_id": 248070,
+            "selector_rank": 256,
+            "selector_top_k": 16,
+            "target_layer_ids": [
+              5,
+              19,
+              33,
+              47,
+              61
+            ]
+          },
+          "dtype": "bfloat16",
+          "eos_token_id": 248044,
+          "head_dim": 128,
+          "hidden_act": "silu",
+          "hidden_size": 5120,
+          "initializer_range": 0.02,
+          "intermediate_size": 17408,
+          "layer_types": [
+            "sliding_attention",
+            "sliding_attention",
+            "sliding_attention",
+            "sliding_attention",
+            "sliding_attention"
+          ],
+          "max_position_embeddings": 262144,
+          "max_window_layers": 5,
+          "model_type": "qwen3",
+          "num_attention_heads": 32,
+          "num_hidden_layers": 5,
+          "num_key_value_heads": 8,
+          "num_target_layers": 64,
+          "pad_token_id": 248044,
+          "rms_norm_eps": 1e-06,
+          "rope_parameters": {
+            "rope_theta": 10000000,
+            "rope_type": "default"
+          },
+          "sliding_window": 2048,
+          "tie_word_embeddings": false,
+          "transformers_version": "5.15.0",
+          "use_cache": true,
+          "use_sliding_window": true,
+          "vocab_size": 248320
+        }
+      }
+    }
+  },
+  "wheel": {
+    "name": "1cat_vllm-1.5.1-cp312-cp312-linux_x86_64.whl",
+    "sha256": "757f2200ba6bd20f7e3e5c8fc68c7e05461df6d284baf676ac0c16ce19434959",
+    "bytes": 181116240
+  },
+  "launch_argv": [
+    "~/1cat/.venv/bin/python",
+    "~/1cat/.venv/bin/vllm",
+    "serve",
+    "QUASAR-QAT/Qwen3.8-27B-QUASAR-NVFP4",
+    "--served-model-name",
+    "qwen3.8-27b-1cat",
+    "--dtype",
+    "half",
+    "--tensor-parallel-size",
+    "2",
+    "--attention-backend",
+    "FLASH_ATTN_V100",
+    "--kv-cache-dtype",
+    "fp8_e4m3",
+    "--max-model-len",
+    "262144",
+    "--max-num-seqs",
+    "1",
+    "--max-num-batched-tokens",
+    "8192",
+    "--block-size",
+    "2048",
+    "--mamba-block-size",
+    "8192",
+    "--gpu-memory-utilization",
+    "0.90",
+    "--enable-prefix-caching",
+    "--mamba-cache-mode",
+    "align",
+    "--reasoning-parser",
+    "qwen3",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser",
+    "qwen3_coder",
+    "--default-chat-template-kwargs",
+    "{\"enable_thinking\":true,\"reasoning_effort\":\"medium\"}",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8100",
+    "--disable-custom-all-reduce",
+    "--prefix-cache-retention-interval",
+    "0",
+    "--no-async-scheduling",
+    "--speculative-config",
+    "{\"method\":\"dflash\",\"model\":\"incoai/Qwen3.8-27B-DFlash2\",\"kv_cache_dtype\":\"auto\"}",
+    "--kv-transfer-config",
+    "{\n  \"kv_connector\": \"OffloadingConnector\",\n  \"kv_role\": \"kv_both\",\n  \"kv_connector_extra_config\": {\n    \"spec_name\": \"CPUOffloadingSpec\",\n    \"cpu_bytes_to_use\": 34359738368,\n    \"eviction_policy\": \"lru\"\n  }\n}"
+  ],
+  "performance_environment": [
+    "CUDA_DEVICE_ORDER=PCI_BUS_ID",
+    "CUDA_VISIBLE_DEVICES=0,1",
+    "NCCL_P2P_DISABLE=1"
+  ]
+}

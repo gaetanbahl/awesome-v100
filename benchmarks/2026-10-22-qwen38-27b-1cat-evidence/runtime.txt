@@ -1,0 +1,20 @@
+{"profile":"qwen38_27b_nvfp4_dflash2","sm70":true,"scope":"configured_capabilities","expected_acceleration":["profile_hardware","dflash2_verifier","batch_gemm","e4m3_grouped_fp32","long_context","scalar_tail","q8000_prefill","compile_graph"],"paths":{"profile_hardware":{"enabled":false,"reason":"contract_mismatch:tensor_parallel_size=2≠4","tp":2},"dflash2_verifier":{"enabled":true,"reason":null,"switches":{"VLLM_SM70_DFLASH2_FUSED_GDN_VERIFY":true,"VLLM_SM70_DFLASH2_FUSED_GDN_COMBINED_SPLIT":true,"VLLM_SM70_DFLASH2_CONTEXT_PIPELINE":true,"VLLM_SM70_DFLASH2_CONTEXT_KV_GRAPH":true,"VLLM_SM70_DFLASH2_QUANT_LM_HEAD":true,"VLLM_SM70_DFLASH2_FP32_LOGITS":true,"VLLM_SM70_FP8_QPN8":true,"VLLM_SM70_DFLASH2_QPN8_RERANK":true,"VLLM_SM70_DFLASH2_QPN8_DENSE_ORDER":true,"VLLM_SM70_DFLASH2_QPN8_ALLOW_CANDIDATE_ORDER":false,"VLLM_SM70_DFLASH2_VERIFY_FASTPATH":true,"VLLM_SM70_DFLASH2_FUSED_GDN_METADATA":true,"VLLM_SM70_DFLASH2_FUSED_GDN_NORM":true,"VLLM_SM70_DFLASH2_FUSED_GDN_SPLIT":true,"VLLM_SM70_DFLASH2_FUSED_GEMMA_RMS":true,"VLLM_SM70_DFLASH2_FIXED_GEMMA_RMS":true,"VLLM_SM70_DFLASH2_FUSED_SMALLQ_METADATA":true,"VLLM_SM70_DFLASH2_GROUPED_SMALLQ_METADATA":true,"VLLM_SM70_DFLASH2_SPARSE_TARGET_REJECTION":true,"VLLM_SM70_DFLASH2_SHARDED_CONTEXT_FC":true}},"batch_gemm":{"enabled":true,"reason":null,"switches":{"VLLM_SM70_BATCH_GEMM_LAYOUTS":true,"VLLM_SM70_AWQ_WARMUP_MAX_M":64,"VLLM_SM70_FP8_DENSE_TUNE_MAX_M":64,"VLLM_SM70_NVFP4_DENSE_TUNE_MAX_M":64}},"qwen38_decode":{"enabled":false,"reason":"not_applicable","switches":{"VLLM_SM70_QWEN38_FP16_GEMV":false,"VLLM_SM70_QWEN38_FUSED_GDN_INPUT_FP16":false,"VLLM_SM70_QWEN38_FUSED_HC_FP16":false,"VLLM_QWEN3NEXT_ENABLE_SHARED_MOE_OVERLAP":false,"VLLM_SM70_MOE_ADD_ALLREDUCE":false}},"e4m3_grouped_fp32":{"enabled":true,"reason":null,"kv_cache_dtype":"fp8_e4m3","switches":{"VLLM_FLASH_V100_E4M3_GROUPED_FP32":true}},"long_context":{"enabled":true,"reason":null,"block_size":2048},"scalar_tail":{"enabled":true,"reason":null,"block_size":2048,"switches":{"VLLM_SM70_DFLASH2_TAIL_CUDAGRAPHS":true,"VLLM_FLASH_V100_DECODE_PARTITION_SIZE":null}},"q8000_prefill":{"enabled":true,"reason":null,"max_num_batched_tokens":8192,"switches":{"VLLM_FLASH_V100_PREFILL_D256_GQA_V37":false}},"compile_graph":{"enabled":true,"reason":null,"mode":"VLLM_COMPILE","cudagraph_mode":"FULL_AND_PIECEWISE"},"compile_cache":{"enabled":true,"reason":null,"mode":"VLLM_COMPILE","switches":{"VLLM_DISABLE_COMPILE_CACHE":false,"VLLM_USE_AOT_COMPILE":true,"force_disable_caches":false,"torch_force_disable_caches":false}}},"linear_kernel_policy":{"scope":"ct_nvfp4_linear","status":"runtime_guarded","configuration":{"qpn2":true,"prefill":true,"shared_weight":true,"shared_scales":true,"prefill_min_m":1024,"qualified":true,"resolved":true},"qpn2_reason":null,"default_qualification_reason":null},"expected_failures":["profile_hardware: contract_mismatch:tensor_parallel_size=2≠4"]}index, clocks_event_reasons.active, ecc.errors.corrected.volatile.total, ecc.errors.uncorrected.volatile.total
+0, 0x0000000000000000, 0, 0
+1, 0x0000000000000000, 0, 0
+2, 0x0000000000000001, 0, 0
+    PID PSR   RSS     ELAPSED COMMAND
+   2208   0 2492964  22:29:22 vllm
+   2564  20 20579180 22:28:38 VLLM::Worker_TP
+   2565  15 20589692 22:28:38 VLLM::Worker_TP
+bin
+cuda
+cuda-12
+cuda-12.8
+etc
+games
+include
+lib
+man
+sbin
+share
+src
