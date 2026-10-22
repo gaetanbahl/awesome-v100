@@ -1,0 +1,15 @@
+{"version":"0.40.3"}{"models":[{"name":"qwen3-vl:4b-instruct-q8_0","model":"qwen3-vl:4b-instruct-q8_0","size":5312023100,"digest":"c6aab124f79dbdaead6260f24da666be77d84d8f8462340b3d4732409ca65a0e","details":{"parent_model":"","format":"gguf","family":"qwen3vl","families":["qwen3vl","clip"],"parameter_size":"4.0B","quantization_level":"Q8_0"},"expires_at":"2026-10-22T21:40:05.377050717Z","size_vram":5312023100,"context_length":4096,"runner":"llamacpp"}]}index, memory.used [MiB], temperature.gpu, clocks_event_reasons.active, ecc.errors.corrected.volatile.total, ecc.errors.uncorrected.volatile.total
+0, 30144 MiB, 54, 0x0000000000000000, 0, 0
+1, 30138 MiB, 48, 0x0000000000000000, 0, 0
+2, 31938 MiB, 60, 0x0000000000000000, 0, 0
+pid, process_name, used_gpu_memory [MiB]
+2564, VLLM::Worker_TP0, 30108 MiB
+2565, VLLM::Worker_TP1, 30102 MiB
+15214, VLLM::EngineCore, 25492 MiB
+17468, /usr/local/lib/ollama/llama-server, 6404 MiB
+    PID     ELAPSED COMMAND
+  15141       40:55 vllm
+  15214       40:23 VLLM::EngineCor
+  17014       10:34 ollama
+  17468       06:28 llama-server
+resident_service_health=200

@@ -1,0 +1,194 @@
+{
+  "version": {
+    "version": "0.40.3"
+  },
+  "model": {
+    "name": "qwen3-vl:4b-instruct-q8_0",
+    "model": "qwen3-vl:4b-instruct-q8_0",
+    "modified_at": "2026-10-21T21:32:30.918304944Z",
+    "size": 5120350129,
+    "digest": "c6aab124f79dbdaead6260f24da666be77d84d8f8462340b3d4732409ca65a0e",
+    "details": {
+      "parent_model": "dhiltgen/qwen3-vl:4b-instruct-q8_0-llamacpp",
+      "format": "gguf",
+      "family": "qwen3vl",
+      "families": [
+        "qwen3vl",
+        "clip"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q8_0",
+      "context_length": 262144,
+      "embedding_length": 2560,
+      "runner": "llamacpp"
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools"
+    ]
+  },
+  "show": {
+    "thinking": {
+      "values": [
+        false
+      ],
+      "default": false
+    },
+    "parameters": "temperature                    1\ntop_k                          20\ntop_p                          0.95",
+    "template": "{{ .Prompt }}",
+    "details": {
+      "parent_model": "dhiltgen/qwen3-vl:4b-instruct-q8_0-llamacpp",
+      "format": "gguf",
+      "family": "qwen3vl",
+      "families": [
+        "qwen3vl",
+        "clip"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q8_0",
+      "runner": "llamacpp"
+    },
+    "model_info": {
+      "general.architecture": "qwen3vl",
+      "general.file_type": 7,
+      "general.parameter_count": 4022468096,
+      "general.quantization_version": 2,
+      "qwen3vl.attention.head_count": 32,
+      "qwen3vl.attention.head_count_kv": 8,
+      "qwen3vl.attention.key_length": 128,
+      "qwen3vl.attention.layer_norm_rms_epsilon": 1e-06,
+      "qwen3vl.attention.value_length": 128,
+      "qwen3vl.block_count": 36,
+      "qwen3vl.context_length": 262144,
+      "qwen3vl.embedding_length": 2560,
+      "qwen3vl.feed_forward_length": 9728,
+      "qwen3vl.n_deepstack_layers": 3,
+      "qwen3vl.rope.dimension_sections": [
+        24,
+        20,
+        20,
+        0
+      ],
+      "qwen3vl.rope.freq_base": 5000000,
+      "tokenizer.ggml.add_eos_token": false,
+      "tokenizer.ggml.add_padding_token": false,
+      "tokenizer.ggml.eos_token_id": 151645,
+      "tokenizer.ggml.eos_token_ids": [
+        151645,
+        151643
+      ],
+      "tokenizer.ggml.merges": [],
+      "tokenizer.ggml.model": "gpt2",
+      "tokenizer.ggml.padding_token_id": 151643,
+      "tokenizer.ggml.pre": "qwen2",
+      "tokenizer.ggml.scores": [],
+      "tokenizer.ggml.token_type": [],
+      "tokenizer.ggml.tokens": []
+    },
+    "projector_info": {
+      "clip.has_vision_encoder": true,
+      "clip.projector_type": "qwen3vl_merger",
+      "clip.use_gelu": true,
+      "clip.vision.attention.head_count": 16,
+      "clip.vision.attention.layer_norm_epsilon": 1e-06,
+      "clip.vision.block_count": 24,
+      "clip.vision.deepstack_visual_indexes": [
+        5,
+        11,
+        17
+      ],
+      "clip.vision.embedding_length": 1024,
+      "clip.vision.feed_forward_length": 4096,
+      "clip.vision.image_mean": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "clip.vision.image_size": 768,
+      "clip.vision.image_std": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "clip.vision.max_pixels": 16777216,
+      "clip.vision.min_pixels": 65536,
+      "clip.vision.num_channels": 3,
+      "clip.vision.patch_size": 16,
+      "clip.vision.projection_dim": 2560,
+      "clip.vision.rope.freq_base": 10000,
+      "clip.vision.spatial_merge_size": 2,
+      "clip.vision.temporal_patch_size": 2,
+      "general.architecture": "clip",
+      "general.parameter_count": 415347712
+    },
+    "capabilities": [
+      "completion",
+      "vision",
+      "tools"
+    ],
+    "modified_at": "2026-10-21T21:32:30.918304944Z",
+    "requires": "0.30.0"
+  },
+  "environment": {
+    "OLLAMA_NUM_PARALLEL": "1",
+    "OLLAMA_HOST": "0.0.0.0:11435",
+    "OLLAMA_MAX_LOADED_MODELS": "1",
+    "OLLAMA_CONTEXT_LENGTH": "4096",
+    "CUDA_VISIBLE_DEVICES": "2 (physical GPU; original environment uses its UUID)"
+  },
+  "initial_ps": {
+    "models": []
+  },
+  "manifest": {
+    "schemaVersion": 2,
+    "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+    "config": {
+      "mediaType": "application/vnd.docker.container.image.v1+json",
+      "digest": "sha256:d69bfe2af72537041c120c86986ede12583930d6467e17edd182192c1022e69c",
+      "size": 204
+    },
+    "layers": [
+      {
+        "mediaType": "application/vnd.ollama.image.model",
+        "digest": "sha256:aa2d883c82c13a60745df2c8e656db58f698e20ef4cf64f6040b466654d4ca80",
+        "size": 4281012768,
+        "from": "dhiltgen/qwen3-vl:4b-instruct-q8_0-llamacpp"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.projector",
+        "digest": "sha256:70ac570fd36b65a64fbb99883c34d5196368c1cf8f63d8402802a34a0ed2b363",
+        "size": 839325760,
+        "from": "dhiltgen/qwen3-vl:4b-instruct-q8_0-llamacpp"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.license",
+        "digest": "sha256:7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2",
+        "size": 11355,
+        "from": "dhiltgen/qwen3-vl:4b-instruct-q8_0-llamacpp"
+      },
+      {
+        "mediaType": "application/vnd.ollama.image.params",
+        "digest": "sha256:f6417cb1e26962991f8e875a93f3cb0f92bc9b4955e004881251ccbf934a19d2",
+        "size": 42,
+        "from": "dhiltgen/qwen3-vl:4b-instruct-q8_0-llamacpp"
+      },
+      {
+        "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+        "digest": "sha256:c6aab124f79dbdaead6260f24da666be77d84d8f8462340b3d4732409ca65a0e",
+        "size": 1112
+      }
+    ],
+    "runner": "llamacpp",
+    "format": "gguf"
+  },
+  "manifest_sha256": "e47f41f1071900f9915f7dbbd487d5df57825289ef1a054011391dd91df05d1e",
+  "ollama_binary": {
+    "sha256": "1c66ac15d93ba17f2abe47d93262a62290b2233fb3c9b745564b31fd94815bd7",
+    "bytes": 29835312
+  },
+  "llama_server_binary": {
+    "sha256": "234b05b2138264f8fb263c3205e85f4c290e8afe5067e280a4f6f90cdac5696b",
+    "bytes": 15096
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "request": {
+    "model": "qwen3-vl:4b-instruct-q8_0",
+    "prompt": "What is 2 + 2? Reply with the number only.",
+    "stream": false,
+    "keep_alive": "30m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 16,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "elapsed_s": 4.266416976999608,
+  "response": {
+    "model": "qwen3-vl:4b-instruct-q8_0",
+    "created_at": "2026-10-22T21:03:45.945493418Z",
+    "response": "4",
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 4221875411,
+    "load_duration": 4171261800,
+    "prompt_eval_count": 22,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 32889000,
+    "eval_count": 2,
+    "eval_duration": 11255000
+  }
+}

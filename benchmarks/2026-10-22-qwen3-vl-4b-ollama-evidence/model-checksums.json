@@ -1,0 +1,16 @@
+[
+  {
+    "media_type": "application/vnd.ollama.image.model",
+    "bytes": 4281012768,
+    "expected": "sha256:aa2d883c82c13a60745df2c8e656db58f698e20ef4cf64f6040b466654d4ca80",
+    "actual": "sha256:aa2d883c82c13a60745df2c8e656db58f698e20ef4cf64f6040b466654d4ca80",
+    "matches": true
+  },
+  {
+    "media_type": "application/vnd.ollama.image.projector",
+    "bytes": 839325760,
+    "expected": "sha256:70ac570fd36b65a64fbb99883c34d5196368c1cf8f63d8402802a34a0ed2b363",
+    "actual": "sha256:70ac570fd36b65a64fbb99883c34d5196368c1cf8f63d8402802a34a0ed2b363",
+    "matches": true
+  }
+]
