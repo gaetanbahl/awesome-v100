@@ -1,0 +1,30 @@
+index, memory.used [MiB], temperature.gpu, pcie.link.gen.current, pcie.link.width.current, clocks_event_reasons.active, ecc.errors.corrected.volatile.total, ecc.errors.uncorrected.volatile.total
+0, 30144 MiB, 54, 3, 16, 0x0000000000000000, 0, 0
+1, 30138 MiB, 48, 3, 8, 0x0000000000000000, 0, 0
+2, 25534 MiB, 62, 3, 16, 0x0000000000000000, 0, 0
+port8100_health=200
+port8101_health=200
+    PID     ELAPSED COMMAND
+   2208    23:00:55 vllm
+  15141       20:04 vllm
+  15214       19:32 VLLM::EngineCor
+vllm:num_requests_running{engine="0",model_name="qwen3.8-27b-1cat"} 0.0
+vllm:num_requests_waiting{engine="0",model_name="qwen3.8-27b-1cat"} 0.0
+vllm:request_success_total{engine="0",finished_reason="stop",model_name="qwen3.8-27b-1cat"} 1334.0
+vllm:request_success_total{engine="0",finished_reason="length",model_name="qwen3.8-27b-1cat"} 33.0
+vllm:request_success_total{engine="0",finished_reason="abort",model_name="qwen3.8-27b-1cat"} 0.0
+vllm:request_success_total{engine="0",finished_reason="error",model_name="qwen3.8-27b-1cat"} 0.0
+vllm:request_success_total{engine="0",finished_reason="repetition",model_name="qwen3.8-27b-1cat"} 0.0
+vllm:num_requests_running{engine="0",model_name="qwen3.8-27b-sidecar"} 0.0
+vllm:num_requests_waiting{engine="0",model_name="qwen3.8-27b-sidecar"} 0.0
+# HELP vllm:num_preemptions_total Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_total counter
+vllm:num_preemptions_total{engine="0",model_name="qwen3.8-27b-sidecar"} 0.0
+# HELP vllm:num_preemptions_created Cumulative number of preemption from the engine.
+# TYPE vllm:num_preemptions_created gauge
+vllm:num_preemptions_created{engine="0",model_name="qwen3.8-27b-sidecar"} 1.792701136626366e+09
+vllm:request_success_total{engine="0",finished_reason="stop",model_name="qwen3.8-27b-sidecar"} 6.0
+vllm:request_success_total{engine="0",finished_reason="length",model_name="qwen3.8-27b-sidecar"} 33.0
+vllm:request_success_total{engine="0",finished_reason="abort",model_name="qwen3.8-27b-sidecar"} 0.0
+vllm:request_success_total{engine="0",finished_reason="error",model_name="qwen3.8-27b-sidecar"} 0.0
+vllm:request_success_total{engine="0",finished_reason="repetition",model_name="qwen3.8-27b-sidecar"} 0.0

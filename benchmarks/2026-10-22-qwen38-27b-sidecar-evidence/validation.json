@@ -1,0 +1,32 @@
+{
+  "requests_including_warmup": 39,
+  "completed_phases": 2,
+  "isolated_request_counts_match": true,
+  "cold_and_natural_cache_hits_zero": true,
+  "quality_checks": {
+    "arithmetic": true,
+    "json": true,
+    "reasoning": true,
+    "retrieval_0.1": true,
+    "retrieval_0.5": true,
+    "retrieval_0.9": true
+  },
+  "cache_pair_output_equal": [
+    true,
+    true,
+    true
+  ],
+  "natural_finish_reasons": {
+    "natural_explanation_0": "length",
+    "natural_explanation_1": "length",
+    "natural_explanation_2": "length",
+    "natural_coding_0": "length",
+    "natural_coding_1": "length",
+    "natural_coding_2": "length",
+    "natural_planning_0": "length",
+    "natural_planning_1": "length",
+    "natural_planning_2": "length"
+  },
+  "both_servers_final_health_200": true,
+  "other_server_completion_counters_unchanged_since_inventory": true
+}
