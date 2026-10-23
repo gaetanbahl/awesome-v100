@@ -1,0 +1,55 @@
+{
+  "request": {
+    "model": "qwen3.8-27b-mtp-q8",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 17 multiplied by 23? Reply with the integer only."
+      }
+    ],
+    "max_tokens": 256,
+    "seed": 42,
+    "stream": false,
+    "timings_per_token": true
+  },
+  "elapsed_s": 3.456811737996759,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "391",
+          "reasoning_content": "The user wants me to multiply 17 by 23 and respond with just the integer.\n\n17 \u00d7 23 = 17 \u00d7 20 + 17 \u00d7 3 = 340 + 51 = 391\n"
+        }
+      }
+    ],
+    "created": 1792704348,
+    "model": "qwen3.8-27b-mtp-q8",
+    "system_fingerprint": "b11525-609290be6",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 63,
+      "prompt_tokens": 27,
+      "total_tokens": 90,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-WEZoYEAEROUwTOF8Fwe4nNRA981Q9xOV",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 27,
+      "prompt_ms": 2183.043,
+      "prompt_per_token_ms": 80.85344444444445,
+      "prompt_per_second": 12.368056882067828,
+      "predicted_n": 63,
+      "predicted_ms": 1232.182,
+      "predicted_per_token_ms": 19.87390322580645,
+      "predicted_per_second": 50.31724209572936,
+      "draft_n": 51,
+      "draft_n_accepted": 45
+    }
+  }
+}

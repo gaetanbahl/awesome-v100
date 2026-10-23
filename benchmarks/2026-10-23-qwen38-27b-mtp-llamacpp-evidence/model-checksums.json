@@ -1,0 +1,10 @@
+{
+  "Qwen3.8-27B-MTP-Q8_0.gguf": {
+    "bytes": 29047084384,
+    "sha256": "2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf"
+  },
+  "mmproj-Qwen3.8-27B.gguf": {
+    "bytes": 931146016,
+    "sha256": "ac3714bfdddeca31351f2752bf1a63f266f4df87c0b68c895e44945ca704448e"
+  }
+}
