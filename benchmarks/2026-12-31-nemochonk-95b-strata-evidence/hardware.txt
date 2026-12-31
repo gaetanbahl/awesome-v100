@@ -1,0 +1,48 @@
+Thu Dec 31 14:50:31 UTC 2026
+03bfd7fa6b43cb5cde8f060b01ffb526eda0d7b3
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Linux 6.8.0-163-generic x86_64
+ldd (Ubuntu GLIBC 2.39-0ubuntu8.14) 2.39
+CPU(s):                                  32
+Model name:                              Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+Socket(s):                               2
+NUMA node0 CPU(s):                       0-7,16-23
+NUMA node1 CPU(s):                       8-15,24-31
+MemTotal:       131882988 kB
+Lexar SSD NM790 2TB  1.9T
+NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.196.11  Sat Nov 14 01:55:18 UTC 2026
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+libcudart.so.12.8.90
+libcublas.so.12.8.5.5
+Python 3.12.3
+index, name, memory.total [MiB], memory.used [MiB], power.limit [W], pcie.link.gen.current, pcie.link.width.current, temperature.gpu, clocks_event_reasons.active, ecc.errors.corrected.volatile.total, ecc.errors.uncorrected.volatile.total
+0, Tesla V100-PCIE-32GB, 32768 MiB, 22942 MiB, 250.00 W, 3, 16, 48, 0x0000000000000000, 0, 0
+1, Tesla V100-PCIE-32GB, 32768 MiB, 26130 MiB, 250.00 W, 3, 8, 49, 0x0000000000000000, 0, 0
+2, Tesla V100-PCIE-32GB, 32768 MiB, 23556 MiB, 250.00 W, 3, 16, 49, 0x0000000000000000, 0, 0
+	GPU0	GPU1	GPU2	CPU Affinity	NUMA Affinity	GPU NUMA ID
+GPU0	 X 	PHB	SYS	0-7,16-23	0		N/A
+GPU1	PHB	 X 	SYS	0-7,16-23	0		N/A
+GPU2	SYS	SYS	 X 	8-15,24-31	1		N/A
+
+[nc] Volta GPU decode routing enabled
+[nc] Volta 3-way Q8 output projection enabled
+[nc] V100 prefill pipeline: 1536 tokens per stage, all resident=1
+[nc] Loaded in 27.62s | CPU=29 thr (mxfp4=avx2-fma, sk=avx2) | FP8=0 KQ_lin=404 KQ_exp=0 SK=0 | P2P=0 | overlap=1 | promote=3 | MTP=1 | eprof=1 | kv=bf16 | chunk=4096
+[nc]   GPU 0 (Tesla V100-PCIE-32GB, sm_70 FP16-TC, blocks 0..13): dense=5.14 GiB, kv+scratch=1.85 GiB, experts=14.34 GiB (512/512 slots/MoE = 100.0%)
+[nc]   GPU 1 (Tesla V100-PCIE-32GB, sm_70 FP16-TC, blocks 14..27): dense=5.06 GiB, kv+scratch=1.85 GiB, experts=17.53 GiB (512/512 slots/MoE = 100.0%)
+[nc]   GPU 2 (Tesla V100-PCIE-32GB, sm_70 FP16-TC, blocks 28..39): dense=6.01 GiB, kv+scratch=1.85 GiB, experts=14.34 GiB (512/512 slots/MoE = 100.0%)
+[nc]   Total VRAM experts: 14848/14848 (100.0%, peer=0) | Host RAM experts: 0.00 GiB
+5b7124abd9fd3baccd477207d3bb78f72be650a83bc9c3d963fe76bbcbe162d6  strata-nemochonk
+98a02233697c54ca61634f65501b2d5b4e1452ea52b6237d3c09505d54e5bc1a  engine/src/nemochonk/nc_engine.cu
+0c3a450efcac787489039cc2a67d958e89750a3a4975d5d2753a638d771d77a0  engine/src/nemochonk/nc_kernels.cu
+7aab76895a2edf11ec028738a4cf26b82d788797a16c1cd6a3de390fc1590026  engine/src/nemochonk/nc_kernels.cuh
+58f03e0d729a0932b989a87795b3529080bf7dec854e518ba78bde92480b034f  engine/src/nemochonk/nc_main.cpp
+ab07da78f227780bfa1fb11b639d0e9758e422e53dfd81299ba274f2f43a2d2f  engine/src/nemochonk/nc_unit_test.cpp
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_CUDA_ARCHITECTURES:UNINITIALIZED=70
+CMAKE_CUDA_COMPILER:FILEPATH=/usr/local/cuda-12.8/bin/nvcc
+V100 grouped routing: 72 cases passed
+ALL UNIT TESTS: PASS
